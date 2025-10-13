@@ -10,7 +10,7 @@ Cras nec arcu a nisi posuere viverra. Duis sapien lacus, sollicitudin sit amet d
 
 Cras fringilla vel mi eu sagittis. Aliquam et quam sodales, sagittis ante eu, posuere quam. Proin dictum iaculis dignissim. Maecenas fringilla eleifend ligula a dignissim. Phasellus ligula est, ultricies a turpis nec, consectetur aliquet neque. Nulla semper erat in dapibus rhoncus. Vestibulum pellentesque felis vitae leo imperdiet venenatis. Nunc non risus tortor.
 
-![](data:image/jpeg;base64...)
+![Sprengel Museum](images/20250509_154152.jpg "Sprengel Museum")
 
 Figure 1: Sprengel Museum
 
