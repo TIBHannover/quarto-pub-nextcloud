@@ -1,0 +1,26 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  language: de
+  title: "Sandbox"
+  author: "Autoren:innen"
+  date: today
+  chapters:
+    - index.qmd
+    - markdown/sandboxdoc01.qmd
+    - markdown/sandboxdoc02.qmd
+    - markdown/sandboxdoc03.qmd
+  downloads: [pdf, epub, docx]  
+
+format:
+  html:
+    theme: morph
+  pdf:
+    documentclass: scrreprt
+  epub: default
+  docx: default  
+
+
+
