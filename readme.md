@@ -45,7 +45,7 @@ To preview use:
 
      quarto check
      quarto render
-     quarto render    
+     quarto preview    
 
 To publish use: 
 
