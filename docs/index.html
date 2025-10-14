@@ -166,7 +166,15 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#about" id="toc-about" class="nav-link active" data-scroll-target="#about">About</a></li>
+  <li><a href="#about" id="toc-about" class="nav-link active" data-scroll-target="#about">About</a>
+  <ul class="collapse">
+  <li><a href="#a-quarto-book" id="toc-a-quarto-book" class="nav-link" data-scroll-target="#a-quarto-book">A Quarto book</a></li>
+  <li><a href="#guide" id="toc-guide" class="nav-link" data-scroll-target="#guide">Guide</a>
+  <ul class="collapse">
+  <li><a href="#contributors" id="toc-contributors" class="nav-link" data-scroll-target="#contributors">Contributors</a></li>
+  <li><a href="#backend" id="toc-backend" class="nav-link" data-scroll-target="#backend">Backend</a></li>
+  </ul></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -206,10 +214,48 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="about" class="level1 unnumbered">
 <h1 class="unnumbered">About</h1>
-<p>This is a Quarto book.</p>
+<p>A test environment for contributors and technical operators.</p>
+<p>You are welcome to test out the system, just raise an issue and indicate if you want to be an author, technical operator. Of course you can be both.</p>
+<p>Your welcome to do what you like with the setup - it will be overwritten on a regular basis so there is no breaking things.</p>
+<p>The system connects: Nextcloud, Zotero, Quarto, and Notebooks/interactive/data analysis platforms.</p>
+<section id="a-quarto-book" class="level2">
+<h2 class="anchored" data-anchor-id="a-quarto-book">A Quarto book</h2>
 <p>To learn more about Quarto books visit <a href="https://quarto.org/docs/books" class="uri">https://quarto.org/docs/books</a>.</p>
+</section>
+<section id="guide" class="level2">
+<h2 class="anchored" data-anchor-id="guide">Guide</h2>
+<section id="contributors" class="level3">
+<h3 class="anchored" data-anchor-id="contributors">Contributors</h3>
+<ol type="1">
+<li>In the /docs directory edit your .DOCX files or add more .DOCX files as needed.</li>
+<li>Note: To ensure reliable publishing the word processor needs to be used properly: Set you language, use styles and proper formatting for lists, figures, tables, paragraph spacing, etc. Use the Navigator function and the show invisibles. Ask a publication manager to review your file if uncertain about word processor formatting.</li>
+<li>Images - please upload images to the /images directory and then in sert in your DOCX files as this helps with later publishing. You dont have to do thsi, but it helps keep things tidy.</li>
+<li>Connect your Zotero account via Nextcloud by generating a Zotero API key, configuring Zotero permissions, adding to your personal account on Nextcloud. Note Nextcloud and Zotero use seems to be temperamental.</li>
+<li>Invite co-authors.</li>
+<li>To preview publishing raise an issue to request a publication render. Include the files order in your issue. Note this is a public test site, your edits will be made public on the web.</li>
+</ol>
+<p>Table of contents e.g.&nbsp;</p>
+<pre><code>doc1.docx
+doc2.docx
+doc3.docx </code></pre>
+</section>
+<section id="backend" class="level3">
+<h3 class="anchored" data-anchor-id="backend">Backend</h3>
+<p>Have Quarto CLI installed or use via VScode.</p>
+<p>Use Pandoc from inside Quarto to convert .DOCX to Markdown and generate media. Output to the markdown directory.</p>
+<pre><code>quarto pandoc --extract-media ./images sandboxdoc04.docx -o output2.qmd</code></pre>
+<p>Edit the Qurato table of contents as needed, see _quarto.yml</p>
+<p>To preview use:</p>
+<pre><code> quarto check
+ quarto render
+ quarto render    </code></pre>
+<p>To publish use:</p>
+<pre><code>quarto publish gh-pages</code></pre>
+<p>Save and commit and resources used if needed.</p>
 
 
+</section>
+</section>
 </section>
 
 </main> <!-- /main -->
