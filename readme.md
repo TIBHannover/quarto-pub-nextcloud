@@ -51,4 +51,4 @@ To publish use:
 
     quarto publish gh-pages
 
-Save and commit and resources used if needed.    
+Save and commit resources used if needed.    
