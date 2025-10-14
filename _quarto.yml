@@ -12,6 +12,8 @@ book:
     - markdown/sandboxdoc01.qmd
     - markdown/sandboxdoc02.qmd
     - markdown/sandboxdoc03.qmd
+  repo-url: https://github.com/TIBHannover/quarto-pub-nextcloud
+  repo-actions: [edit, source, issue]
   downloads: [pdf, epub, docx]  
 
 format:
